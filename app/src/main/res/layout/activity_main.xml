@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#E53935">
+
+    <!-- CEB Logo -->
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/ceb_logo"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Button to open Bill Calculator -->
+    <Button
+        android:id="@+id/btnOpenCalculator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/open_calculator"
+        android:textSize="24sp"
+        android:textColor="#581929"
+        android:backgroundTint="#FFEA00" />
+</LinearLayout>

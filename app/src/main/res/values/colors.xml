@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ceb_red">#E53935</color>
+    <color name="ceb_yellow">#FFEA00</color>
+    <color name="ceb_button_text">#581929</color>
+    <color name="white">#FFFFFF</color>
+
+
+</resources>
